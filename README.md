@@ -8,7 +8,7 @@
 学生开发者 · 做隐私优先的陪伴型 AI、游戏，以及赋能教育的技术
 
 [![GitHub](https://img.shields.io/badge/GitHub-jason081112-181717?logo=github&logoColor=white)](https://github.com/jason081112)
-[![Pre_Alpha](https://img.shields.io/badge/Pre_Alpha-in%20progress-2ea44f?logo=python&logoColor=white)](https://github.com/jason081112/Pre_Alpha)
+[![Alpha](https://img.shields.io/badge/Alpha-live%20beta-2ea44f?logo=python&logoColor=white)](https://47.239.51.212.sslip.io/)
 [![Email](https://img.shields.io/badge/Email-contact-blue)](mailto:58059436+jason081112@users.noreply.github.com)
 
 </div>
@@ -17,7 +17,7 @@
 
 You could describe me as —
 
-- 🤖 **companion AI builder** — building **Pre_Alpha**, a privacy-first companion AI: distill chat logs into a persona, run the persona engine in the cloud, and expose it through Web/PWA and an OpenAI-compatible API. P0–P3 are complete; the Web interaction layer (P4) is in progress.
+- 🤖 **companion AI builder** — shipped **Alpha**, a privacy-first companion AI: single-persona chat with long-term memory, BYOK subscriptions, and an OpenAI-compatible API. Live at [47.239.51.212.sslip.io](https://47.239.51.212.sslip.io/), built on the OpenHer persona engine.
 - 🎓 **edtech builder** — puts technology and AI behind education: a gaokao essay evaluator that auto-detects **应用文 & 读后续写** and scores against the official rubric, plus an agent skill that distills a writer's style and recreates it in new text
 - 🎮 **game maker** — built *Nyan Hero*, a browser platformer with difficulty progression, multi-mode obstacles, and four playable characters
 - 🌍 **open-source translator** — contributed Simplified & Traditional Chinese to [Sniffnet](https://github.com/GyulyVGC/sniffnet) (41k+ ⭐), merged and added to the official contributors list
@@ -26,24 +26,24 @@ You could describe me as —
 
 ## 🚧 Currently Building
 
-### 🫧 Pre_Alpha — privacy-first companion AI
+### 🫧 Alpha — privacy-first companion AI
 
-Distill chat logs into a persona, then run the persona engine in the cloud. Web/PWA first; raw chat logs are not uploaded or stored.
+A single-persona companion (小岚) you can actually talk to: streaming chat with multi-bubble rhythm, long-term memory, BYOK model choice, and an OpenAI-compatible API.
 
-把聊天记录蒸馏成一个人格，引擎在云端运行；Web/PWA 优先，原始聊天记录不上传、不入库。
+一个真正能聊的陪伴型产品：流式对话、多段气泡、长期记忆、BYOK 模型选择，以及 OpenAI 兼容接口。
 
-**P0–P3 complete · P4 in progress · P0–P3 完成，P4 进行中**
+**Live beta · 公开 beta** → [47.239.51.212.sslip.io](https://47.239.51.212.sslip.io/)
 
-- **P1 backend** — invite auth and per-user sessions, rate limits, multi-provider routing with encrypted BYOK keys, externalized state, OpenAI-compatible `POST /v1/chat/completions`
-- **P2 distillation** — Distilly pipeline from user-exported chat logs to a six-layer persona; synthetic colleague and relationship goldens with structure and privacy guards
-- **P3 bridge** — `profile2soul` mapping, SOUL.md export, style seeds, drives and host-side memory loading
-- **P4 interaction** — single-file Web chat, real streaming over WebSocket, multi-segment messages, persona CRUD API, chat history export. Persona wizard and per-user storage isolation are next.
+- **Chat** — email sign-up with verification code, streaming replies with human-like pacing, per-user memory and persona state, daily free quota on the platform model
+- **BYOK & billing** — bring your own model key (8 providers), 30 free turns for new users, then $9/mo or $90/yr subscription via Waffo, promo codes supported
+- **Trust & safety** — input/output moderation, reporting with email alerts, 7-day-cooling-off account deletion with full cascade, no card data stored
+- **Ops** — Docker Compose (app + Caddy), `/healthz` and `/readyz`, ACR-hosted images with rollback, nightly SQLite snapshots kept 30 days
 
-[Repo](https://github.com/jason081112/Pre_Alpha) · [Project homepage](https://jason081112.github.io/Pre_Alpha/) · [Progress board](https://github.com/users/jason081112/projects/1)
+[Repo](https://github.com/jason081112/Pre_Alpha) · [Pricing](https://jason081112.github.io/Pre_Alpha/pricing/) · [Privacy](https://jason081112.github.io/Pre_Alpha/legal/privacy.html) · [Progress board](https://github.com/users/jason081112/projects/1)
 
-`Python` `FastAPI` `Web/PWA` `OpenAI-compatible` `WIP`
+`Python` `FastAPI` `Web/PWA` `OpenAI-compatible` `Docker`
 
-> **Next:** P4 — persona setup wizard, per-user persona storage isolation, and mobile polish.
+> **Next:** Capacitor Android build, self-serve subscription cancellation, and multi-persona support.
 
 ---
 
